@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Executive Lens | Workforce Intelligence</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .atmospheric-shadow {
+            box-shadow: 0px 12px 32px rgba(5, 26, 62, 0.06);
+        }
+        .signature-gradient {
+            background: linear-gradient(135deg, #003d9b 0%, #0052cc 100%);
+        }
+        .glass-morphism {
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-on-surface": "#edf0ff",
+                        "surface-container-low": "#f1f3ff",
+                        "on-secondary-fixed-variant": "#374763",
+                        "surface-variant": "#d8e2ff",
+                        "on-primary-fixed-variant": "#0040a2",
+                        "on-error-container": "#93000a",
+                        "on-surface": "#051a3e",
+                        "outline": "#737685",
+                        "error-container": "#ffdad6",
+                        "on-secondary-container": "#51617e",
+                        "tertiary-container": "#8c4a00",
+                        "surface": "#faf9ff",
+                        "on-error": "#ffffff",
+                        "primary-fixed": "#dae2ff",
+                        "on-tertiary-container": "#ffc9a0",
+                        "primary-container": "#0052cc",
+                        "surface-container-high": "#e1e8ff",
+                        "on-tertiary-fixed-variant": "#6e3900",
+                        "tertiary-fixed-dim": "#ffb77e",
+                        "primary-fixed-dim": "#b2c5ff",
+                        "secondary": "#4f5f7b",
+                        "error": "#ba1a1a",
+                        "on-primary": "#ffffff",
+                        "outline-variant": "#c3c6d6",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-dim": "#ccdaff",
+                        "secondary-container": "#cdddff",
+                        "secondary-fixed-dim": "#b7c7e8",
+                        "inverse-primary": "#b2c5ff",
+                        "on-primary-container": "#c4d2ff",
+                        "on-primary-fixed": "#001848",
+                        "tertiary-fixed": "#ffdcc3",
+                        "on-secondary-fixed": "#091c35",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-highest": "#d8e2ff",
+                        "background": "#faf9ff",
+                        "primary": "#003d9b",
+                        "surface-tint": "#0c56d0",
+                        "on-tertiary-fixed": "#2f1500",
+                        "surface-container": "#e9edff",
+                        "surface-bright": "#faf9ff",
+                        "on-secondary": "#ffffff",
+                        "on-surface-variant": "#434654",
+                        "tertiary": "#6a3600",
+                        "secondary-fixed": "#d6e3ff",
+                        "inverse-surface": "#1d3054",
+                        "on-background": "#051a3e"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            }
+        }
+    </script>
+</head>
+<body class="bg-surface font-body text-on-surface">
+<!-- SideNavBar Shell -->
+<aside class="h-screen w-64 fixed left-0 top-0 bg-slate-50 dark:bg-slate-900 border-none flex flex-col h-full py-6 px-4 z-50">
+<div class="mb-10 px-2">
+<h1 class="text-xl font-bold tracking-tight text-blue-900 dark:text-blue-100 font-headline">Executive Lens</h1>
+<p class="text-[0.65rem] uppercase tracking-widest text-slate-500 font-bold mt-1">Workforce Intelligence</p>
+</div>
+<nav class="flex-1 space-y-1">
+<div class="mb-4">
+<span class="px-2 text-[0.7rem] font-bold text-slate-400 uppercase tracking-widest font-label">Main Menu</span>
+</div>
+<!-- Dashboard Active -->
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-blue-700 dark:text-blue-400 font-bold border-r-4 border-blue-700 dark:border-blue-400 transition-all duration-150 bg-slate-100 dark:bg-slate-800" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="text-sm">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-slate-500 dark:text-slate-400 font-medium hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="badge">badge</span>
+<span class="text-sm">Directory</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-slate-500 dark:text-slate-400 font-medium hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="event_busy">event_busy</span>
+<span class="text-sm">Leave Management</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-slate-500 dark:text-slate-400 font-medium hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="pending_actions">pending_actions</span>
+<span class="text-sm">Attendance</span>
+</a>
+</nav>
+<div class="mt-auto space-y-1 pt-6 border-t border-slate-200 dark:border-slate-800">
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-slate-500 dark:text-slate-400 font-medium hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="text-sm">Settings</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-slate-500 dark:text-slate-400 font-medium hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="help">help</span>
+<span class="text-sm">Support</span>
+</a>
+</div>
+</aside>
+<!-- TopNavBar Shell -->
+<header class="fixed top-0 right-0 w-[calc(100%-16rem)] h-16 z-40 bg-white/80 dark:bg-slate-950/80 backdrop-blur-md shadow-sm dark:shadow-none flex justify-between items-center px-8">
+<div class="flex items-center gap-6">
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400" data-icon="search">search</span>
+<input class="pl-10 pr-4 py-1.5 bg-surface-container-high border-none rounded-xl text-sm focus:ring-1 focus:ring-primary w-64 transition-all" placeholder="Global search..." type="text"/>
+</div>
+<nav class="hidden md:flex items-center gap-6">
+<a class="text-sm font-medium text-blue-700 dark:text-blue-400 border-b-2 border-blue-700 pb-1" href="#">Overview</a>
+<a class="text-sm font-medium text-slate-600 dark:text-slate-400 hover:text-blue-600" href="#">Reports</a>
+<a class="text-sm font-medium text-slate-600 dark:text-slate-400 hover:text-blue-600" href="#">Analytics</a>
+</nav>
+</div>
+<div class="flex items-center gap-5">
+<button class="relative text-slate-600 hover:text-primary transition-colors">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+<span class="absolute top-0 right-0 w-2 h-2 bg-error rounded-full border-2 border-white"></span>
+</button>
+<button class="text-slate-600 hover:text-primary transition-colors">
+<span class="material-symbols-outlined" data-icon="mail">mail</span>
+</button>
+<div class="flex items-center gap-3 pl-4 border-l border-slate-200">
+<div class="text-right">
+<p class="text-sm font-bold text-on-surface font-headline leading-tight">Marcus Thorne</p>
+<p class="text-[0.7rem] text-on-surface-variant font-medium">Head of HR</p>
+</div>
+<img alt="User Profile Avatar" class="w-9 h-9 rounded-full object-cover ring-2 ring-surface-container-high" data-alt="Professional headshot of a middle-aged male executive in a navy blazer against a minimalist gray background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDStTyiJDyx6oik2rH0e540OADni7kLSUCd4PGeh_HMlLyHccot0uCupk_Q5Icnjqvj2_OQygk_bGH9jySRnWeHE95PPIYAg8M9e8DZbHWnPNlIVp2BXQCrfhbjuo44wJGu3ZoDvnJtMw-EdM62Xn9GsPKiHnSCw2hR5ZctAOON1jU-S2gSqePA9FFbGqUUktYwjM0uYo_1-mv3IDA82cX6QEXBERspCVyjp0jMdleyaDo-lQHe02j7mK6cJ8yBcILxPkf4ctzwlrXG"/>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="ml-64 pt-24 pb-12 px-8 min-h-screen">
+<!-- Welcome Section -->
+<section class="mb-10 flex justify-between items-end">
+<div>
+<h2 class="text-3xl font-extrabold text-on-surface font-headline tracking-tight">Organization Overview</h2>
+<p class="text-on-surface-variant mt-1 font-medium">Real-time intelligence across your global workforce.</p>
+</div>
+<div class="flex gap-3">
+<button class="flex items-center gap-2 px-5 py-2.5 rounded-lg border border-outline-variant text-sm font-bold text-on-surface hover:bg-surface-container-low transition-all">
+<span class="material-symbols-outlined text-lg" data-icon="upload_file">upload_file</span>
+                    Export Data
+                </button>
+<button class="signature-gradient flex items-center gap-2 px-6 py-2.5 rounded-lg text-sm font-bold text-white atmospheric-shadow hover:opacity-90 transition-all">
+<span class="material-symbols-outlined text-lg" data-icon="person_add">person_add</span>
+                    Add Employee
+                </button>
+</div>
+</section>
+<!-- KPI Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-4 gap-6 mb-10">
+<!-- Metric 1 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl atmospheric-shadow">
+<div class="flex justify-between items-start mb-4">
+<div class="p-2 bg-primary-fixed rounded-lg text-primary">
+<span class="material-symbols-outlined" data-icon="group">group</span>
+</div>
+<span class="text-xs font-bold text-primary px-2 py-1 bg-on-primary-container/15 rounded-full">+4.2%</span>
+</div>
+<p class="text-xs font-bold text-on-surface-variant uppercase tracking-wider font-label mb-1">Total Employees</p>
+<h3 class="text-3xl font-extrabold text-on-surface font-headline">1,284</h3>
+<div class="mt-4 pt-4 border-t border-surface-container-low">
+<p class="text-[0.7rem] text-on-surface-variant italic">12 new hires this week</p>
+</div>
+</div>
+<!-- Metric 2 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl atmospheric-shadow">
+<div class="flex justify-between items-start mb-4">
+<div class="p-2 bg-tertiary-fixed rounded-lg text-tertiary">
+<span class="material-symbols-outlined" data-icon="flight_takeoff">flight_takeoff</span>
+</div>
+<span class="text-xs font-bold text-tertiary px-2 py-1 bg-tertiary-fixed rounded-full">Active</span>
+</div>
+<p class="text-xs font-bold text-on-surface-variant uppercase tracking-wider font-label mb-1">Active Leaves</p>
+<h3 class="text-3xl font-extrabold text-on-surface font-headline">32</h3>
+<div class="mt-4 pt-4 border-t border-surface-container-low flex items-center gap-2">
+<div class="flex -space-x-2">
+<img class="w-5 h-5 rounded-full ring-2 ring-white" data-alt="close up headshot of a smiling man with a beard" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUlDk0S_Jz6uKyYdEEgim_a-4Ohom7OB_IbarA5zy2bS3ClTJNPjFWDJcwkmcUOdmMWxqpddLau_h9HyGNTU9fLi1LHfP19UtFSZNEFoi6Gg1mxR_FgyCF6tJSo5nZcricT6-8D4zWEDAp6kD52SjznDb_4hugSPSeep2NZV__XVHBemYPRJDPx-UavEI3dcGxU14CIgsNYcliCdQD1j3vbkkJC8z7ybi3MCOVkKuZrbUbKkQYwIuGPE0p4YgF1y3qiM86wChXAV2S"/>
+<img class="w-5 h-5 rounded-full ring-2 ring-white" data-alt="professional portrait of a woman with a bright smile" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFQwMs6AkZyWI4RYVEXw_FTvBkWhLzs8wDjaQlxHOaaAsJd946NMrp0yafNlWenE_mW-SQ7WQHvanYG37sQ4oyJ-O1jlStFXIvFynlNx2Y86AiEUQPgr9YzQX0NE5Ie-gs5bum5tW-yoZvIJupj51NvGxIo9ccLcxEwCGYath4X1ZnJ7TLy8wVe-xkoO0FJOQ4-UGzINwPa4DowDpYDEo5oB-dNS-F1qzIXGHb4txkEI4h6Ti6aWUdLqNB7_gcz8P5zfb9pCfyoOSe"/>
+<div class="w-5 h-5 rounded-full bg-surface-container-high flex items-center justify-center text-[0.5rem] font-bold">+29</div>
+</div>
+</div>
+</div>
+<!-- Metric 3 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl atmospheric-shadow border-l-4 border-error">
+<div class="flex justify-between items-start mb-4">
+<div class="p-2 bg-error-container rounded-lg text-error">
+<span class="material-symbols-outlined" data-icon="timer">timer</span>
+</div>
+<span class="text-xs font-bold text-error px-2 py-1 bg-error-container rounded-full">Urgent</span>
+</div>
+<p class="text-xs font-bold text-on-surface-variant uppercase tracking-wider font-label mb-1">Attendance Logs</p>
+<h3 class="text-3xl font-extrabold text-on-surface font-headline">14</h3>
+<div class="mt-4 pt-4 border-t border-surface-container-low">
+<p class="text-[0.7rem] text-error font-bold">Requires manager review</p>
+</div>
+</div>
+<!-- Metric 4 -->
+<div class="bg-primary text-white p-6 rounded-xl atmospheric-shadow signature-gradient">
+<div class="flex justify-between items-start mb-4">
+<div class="p-2 bg-white/20 rounded-lg text-white">
+<span class="material-symbols-outlined" data-icon="work_history">work_history</span>
+</div>
+</div>
+<p class="text-xs font-bold text-on-primary-container uppercase tracking-wider font-label mb-1">Retention Rate</p>
+<h3 class="text-3xl font-extrabold font-headline">96.8%</h3>
+<div class="mt-4 pt-4 border-t border-white/10">
+<p class="text-[0.7rem] text-white/80">Top 5% in industry sector</p>
+</div>
+</div>
+</div>
+<!-- Secondary Grid: Activity & Approvals -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<!-- Recent Activity Feed (Editorial Style) -->
+<div class="lg:col-span-2 bg-surface-container-lowest rounded-xl atmospheric-shadow p-8">
+<div class="flex justify-between items-center mb-8">
+<h4 class="text-xl font-bold text-on-surface font-headline">Recent Personnel Activity</h4>
+<button class="text-primary text-xs font-bold hover:underline">View Ledger</button>
+</div>
+<div class="space-y-6">
+<!-- Activity Item 1 -->
+<div class="flex items-start gap-5 pb-6 border-b border-surface-container-low last:border-0 last:pb-0">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-surface-container">
+<img alt="Activity User" class="w-full h-full object-cover" data-alt="Professional woman with glasses looking thoughtful in an office setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrVAvdCUujPVhZgBxH3fjRoBFUIvwWZrZA9un2fda7D5wskK9EBzx_ismY6TSX5O_WmJKa3XAIR0NydZW3mcbTfxW5p1D_GjCeKXCAt58-YMFF69KBCV7f_iBDK3O17bw2Kzqot0-bzFL_ZtXTX_5k6pzwxwm8YrLoHHXZh8kpjcbZRMCVoUoyMIRtdUqB_P1r8N8WfRNCqr_tR-2_TFAVc-0tg3JukolwHLW4j9LTgXZw5QUhMSGsU5A4UDjqAwd_q8W9VQGkNvDP"/>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-center mb-1">
+<h5 class="text-sm font-bold text-on-surface">Sarah Jenkins <span class="font-normal text-on-surface-variant">requested a 4-day Leave of Absence</span></h5>
+<span class="text-[0.7rem] font-medium text-slate-400">14m ago</span>
+</div>
+<p class="text-xs text-on-surface-variant mb-4">Category: Personal / Family Care</p>
+<div class="flex gap-2">
+<button class="px-4 py-1.5 rounded-full bg-on-primary-container/15 text-primary text-[0.7rem] font-bold hover:bg-on-primary-container/25 transition-all">Quick Approve</button>
+<button class="px-4 py-1.5 rounded-full bg-surface-container-high text-on-surface-variant text-[0.7rem] font-bold hover:bg-surface-container-highest transition-all">Details</button>
+</div>
+</div>
+</div>
+<!-- Activity Item 2 -->
+<div class="flex items-start gap-5 pb-6 border-b border-surface-container-low last:border-0 last:pb-0">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-surface-container">
+<img alt="Activity User" class="w-full h-full object-cover" data-alt="Man in smart casual attire walking through a modern glass-walled office corridor" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVSGi1avSHWvTCZ0AeFmSZd0hm_P0xgozZ8fToQ01Y_8h_e85d0VxikSdxhZrt9WyU1_jmbYuka7ADm0AZlG9c7ICJ8ScpOJgW6QdQIIfdQGJ9R_OqZYdpPJPQBxGl2ygbQeO-CHOAih6KHhYqyUxsoDv2fzlGA99U_bhwsZ22KgLYuVjUBp2iSg94xJWwQmr7AHWz80UjirDsbB-qI0CyEPw7EP6LJhDAyTk3Dj5SClMwnkpJcy085LS012u_tYBk3iorrEqgkiA-"/>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-center mb-1">
+<h5 class="text-sm font-bold text-on-surface">David Chen <span class="font-normal text-on-surface-variant">submitted Quarterly Performance KPI</span></h5>
+<span class="text-[0.7rem] font-medium text-slate-400">2h ago</span>
+</div>
+<p class="text-xs text-on-surface-variant">Department: Engineering Ops</p>
+</div>
+<div class="flex items-center text-primary">
+<span class="material-symbols-outlined" data-icon="task_alt">task_alt</span>
+</div>
+</div>
+<!-- Activity Item 3 -->
+<div class="flex items-start gap-5 pb-6 border-b border-surface-container-low last:border-0 last:pb-0">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-surface-container">
+<img alt="Activity User" class="w-full h-full object-cover" data-alt="Confident professional woman sitting at a desk with a laptop in a bright airy office" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCkSarIUyVyLH8NiRSXk0ekSRjOhgs1pGK-EFmYmjcKOFODs1MSHCOtr46XZI45inntck3fjExeB3VuQmWApDyQPcXWihL0N53DDCxT7QQ39i7B4lfcLBpg1dIWeysCoYNhg0Y0Cz2tFg6PThFXY4nrRasrKHAVKIdUrULVpV-4dXnuOI2LWvllUqkQjOMbrNw06VmyA5teNFo1vo31ykkGyGBYHhWAaC7PAg5dtpgPBsNo2Cj9q9aR4qym4CIjA1t465x7H4nrcryi"/>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-center mb-1">
+<h5 class="text-sm font-bold text-on-surface">Elena Rodriguez <span class="font-normal text-on-surface-variant">onboarded as "Senior Strategy Lead"</span></h5>
+<span class="text-[0.7rem] font-medium text-slate-400">5h ago</span>
+</div>
+<div class="inline-flex items-center gap-1.5 px-3 py-1 bg-tertiary-fixed rounded-full text-[0.65rem] font-extrabold text-tertiary uppercase tracking-wider">New Talent</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Quick Actions & Status -->
+<div class="space-y-6">
+<!-- Status Card -->
+<div class="bg-surface-container-low rounded-xl p-8 relative overflow-hidden">
+<h4 class="text-sm font-bold text-on-surface-variant uppercase tracking-widest font-label mb-6">Workforce Health</h4>
+<div class="relative w-32 h-32 mx-auto mb-6">
+<svg class="w-full h-full -rotate-90" viewbox="0 0 36 36">
+<path class="text-surface-container-highest" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-width="3"></path>
+<path class="text-primary" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-dasharray="85, 100" stroke-linecap="round" stroke-width="3"></path>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center">
+<span class="text-2xl font-extrabold text-on-surface font-headline">85%</span>
+<span class="text-[0.6rem] font-bold text-on-surface-variant uppercase">Optimal</span>
+</div>
+</div>
+<p class="text-xs text-center text-on-surface-variant px-4">System pulse is stable. Attendance compliance is trending up by 12% from last period.</p>
+</div>
+<!-- Quick Action Menu -->
+<div class="bg-surface-container-lowest rounded-xl atmospheric-shadow p-6">
+<h4 class="text-sm font-bold text-on-surface-variant uppercase tracking-widest font-label mb-4">Command Center</h4>
+<div class="grid grid-cols-2 gap-3">
+<button class="flex flex-col items-center gap-2 p-4 rounded-xl bg-surface-container hover:bg-surface-container-high transition-colors text-primary">
+<span class="material-symbols-outlined text-2xl" data-icon="policy">policy</span>
+<span class="text-[0.7rem] font-bold">New Policy</span>
+</button>
+<button class="flex flex-col items-center gap-2 p-4 rounded-xl bg-surface-container hover:bg-surface-container-high transition-colors text-primary">
+<span class="material-symbols-outlined text-2xl" data-icon="assignment_late">assignment_late</span>
+<span class="text-[0.7rem] font-bold">Review Logs</span>
+</button>
+<button class="flex flex-col items-center gap-2 p-4 rounded-xl bg-surface-container hover:bg-surface-container-high transition-colors text-primary">
+<span class="material-symbols-outlined text-2xl" data-icon="campaign">campaign</span>
+<span class="text-[0.7rem] font-bold">Announce</span>
+</button>
+<button class="flex flex-col items-center gap-2 p-4 rounded-xl bg-surface-container hover:bg-surface-container-high transition-colors text-primary">
+<span class="material-symbols-outlined text-2xl" data-icon="analytics">analytics</span>
+<span class="text-[0.7rem] font-bold">Dept Audit</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Upcoming Departures / Anniversaries (Editorial Style Card) -->
+<section class="mt-10">
+<div class="bg-surface-container-lowest rounded-xl atmospheric-shadow overflow-hidden">
+<div class="p-8 border-b border-surface-container-low flex justify-between items-center">
+<div>
+<h4 class="text-xl font-bold text-on-surface font-headline">Corporate Milestones</h4>
+<p class="text-xs text-on-surface-variant font-medium mt-1">Celebrating talent longevity and expansion.</p>
+</div>
+<div class="flex gap-2">
+<span class="px-3 py-1 bg-tertiary-container text-on-tertiary-container rounded-full text-[0.65rem] font-extrabold uppercase tracking-widest">Q3 Projection</span>
+</div>
+</div>
+<div class="p-8">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<div class="flex gap-4">
+<div class="flex-shrink-0 w-10 h-10 signature-gradient rounded-full flex items-center justify-center text-white">
+<span class="material-symbols-outlined" data-icon="cake">cake</span>
+</div>
+<div>
+<h5 class="text-sm font-bold text-on-surface mb-1">Work Anniversaries</h5>
+<p class="text-xs text-on-surface-variant leading-relaxed">8 employees reaching 5+ years of tenure this month.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="flex-shrink-0 w-10 h-10 bg-tertiary rounded-full flex items-center justify-center text-white">
+<span class="material-symbols-outlined" data-icon="trending_up">trending_up</span>
+</div>
+<div>
+<h5 class="text-sm font-bold text-on-surface mb-1">Internal Promotions</h5>
+<p class="text-xs text-on-surface-variant leading-relaxed">3 departmental transitions pending HR sign-off.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="flex-shrink-0 w-10 h-10 bg-secondary rounded-full flex items-center justify-center text-white">
+<span class="material-symbols-outlined" data-icon="school">school</span>
+</div>
+<div>
+<h5 class="text-sm font-bold text-on-surface mb-1">Certification Pulse</h5>
+<p class="text-xs text-on-surface-variant leading-relaxed">Compliance training at 92% completion rate.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- FAB Suppression: Contextual FAB suppressed on Dashboard to prioritize clean overview -->
+</body></html>

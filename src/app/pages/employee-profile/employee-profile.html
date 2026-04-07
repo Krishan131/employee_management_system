@@ -1,0 +1,236 @@
+
+<!-- TopNavBar (Shared Component) -->
+<header class="fixed top-0 right-0 w-[calc(100%-16rem)] h-16 z-40 bg-white/80 dark:bg-slate-950/80 backdrop-blur-md shadow-sm dark:shadow-none flex justify-between items-center px-8">
+<div class="flex items-center gap-8">
+<div class="relative">
+<span class="absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant material-symbols-outlined">search</span>
+<input class="pl-10 pr-4 py-2 bg-surface-container-high border-none rounded-xl focus:ring-1 focus:ring-primary w-64 text-sm" placeholder="Search Directory..." type="text"/>
+</div>
+<nav class="flex gap-6">
+<a class="text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-300 transition-all text-sm font-medium" href="#">Overview</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-300 transition-all text-sm font-medium" href="#">Reports</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-300 transition-all text-sm font-medium" href="#">Analytics</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 text-on-surface-variant hover:bg-surface-container transition-colors rounded-full">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+<button class="p-2 text-on-surface-variant hover:bg-surface-container transition-colors rounded-full">
+<span class="material-symbols-outlined" data-icon="mail">mail</span>
+</button>
+<div class="flex items-center gap-3 pl-4 border-l border-outline-variant/30">
+<img alt="User Profile Avatar" class="w-8 h-8 rounded-full object-cover" data-alt="close-up portrait of a professional man in his 40s with a friendly expression and short hair in an office setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB13gt89JIOF22b75UMbP87RwDl-lPUq5s05oSXaCq_mjtWTJBQwBgc0wLy-9DoSlgLMCKx0rOmwEw0h78F0rJBYGE2V3MUgmiy3hLKUqff-5GiETLsNBEPPigk0Bs0Vjm44efYwDIR0v-sF0kNzf9ckVJ5QrRwPYh2Pu6SLueBNOKqTSC3ekt1YOEarYyq7qYc3fRFVt8dbGDKf-Tr0cC3LAZ8E0CYLXuhX2O2PLUr2NlCk3fTz8ZthQ4MSawdGLYodVUCdPOf3rnI"/>
+<span class="text-sm font-semibold">Admin Panel</span>
+</div>
+</div>
+</header>
+<!-- Page Canvas -->
+<div class="pt-24 px-8 pb-12">
+<!-- Breadcrumbs / Action Row -->
+<div class="flex justify-between items-end mb-8">
+<div>
+<span class="text-[0.7rem] uppercase tracking-widest font-bold text-on-surface-variant mb-1 block">Directory / Personnel</span>
+<h2 class="text-3xl font-extrabold tracking-tight">Employee Profile</h2>
+</div>
+<div class="flex gap-3">
+<button class="px-5 py-2.5 bg-surface-container-high text-on-surface font-semibold rounded-xl hover:bg-surface-container-highest transition-colors text-sm flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="edit">edit</span>
+                        Edit Profile
+                    </button>
+<button class="px-5 py-2.5 signature-gradient text-white font-semibold rounded-xl atmospheric-shadow text-sm flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="download">download</span>
+                        Export Dossier
+                    </button>
+</div>
+</div>
+<!-- Bento Grid Layout -->
+<div class="grid grid-cols-12 gap-6">
+<!-- Primary Profile Card -->
+<div class="col-span-12 lg:col-span-4 flex flex-col gap-6">
+<div class="bg-surface-container-lowest rounded-xl p-8 atmospheric-shadow relative overflow-hidden">
+<div class="absolute top-0 right-0 w-32 h-32 bg-primary/5 rounded-full -mr-16 -mt-16"></div>
+<div class="flex flex-col items-center text-center relative z-10">
+<img alt="Elena Rodriguez" class="w-32 h-32 rounded-xl object-cover mb-6 ring-4 ring-surface-container-high" data-alt="professional portrait of a confident hispanic woman with glasses and dark hair smiling in a bright modern office" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCudmGwZgBIsVl5SfU6_r-RVuyoOh7p85dYRzEm-A2Of81PA2eLvPmu1j_eaCrlLwNKDDKTwUNqV_TF-MXenvvvdzovaPHdGJaxISvP2_D-5Z3A7NdyQejfOyZGw4uZgK8TvjLfznJpw9Dpm35dClGZn2gdBqfGaqHcr_uZVyFZPL_ARXqrTy_62oTtYdCNDvMBOvccEcIUsF_cy63ZbPUUczBQAuODJU8lr8ICdl8duFzILijTRM_7fi8lF3wIdR8vb3-veoTXVU91"/>
+<h3 class="text-2xl font-bold">Elena Rodriguez</h3>
+<p class="text-primary font-semibold text-sm">Senior Product Architect</p>
+<div class="mt-6 w-full flex justify-center gap-2">
+<span class="px-3 py-1 bg-primary/10 text-primary text-[0.65rem] font-bold uppercase tracking-tighter rounded-full">Engineering</span>
+<span class="px-3 py-1 bg-tertiary-fixed text-tertiary text-[0.65rem] font-bold uppercase tracking-tighter rounded-full">Remote / HQ</span>
+</div>
+<div class="mt-8 w-full space-y-4 text-left border-t border-surface-container pt-6">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container-low flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="mail">mail</span>
+</div>
+<div>
+<p class="text-[0.65rem] uppercase font-bold text-on-surface-variant">Work Email</p>
+<p class="text-sm font-medium">e.rodriguez@exlens.io</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container-low flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="call">call</span>
+</div>
+<div>
+<p class="text-[0.65rem] uppercase font-bold text-on-surface-variant">Phone Number</p>
+<p class="text-sm font-medium">+1 (555) 239-0198</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container-low flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="location_on">location_on</span>
+</div>
+<div>
+<p class="text-[0.65rem] uppercase font-bold text-on-surface-variant">Base Office</p>
+<p class="text-sm font-medium">Madrid Innovation Hub</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Quick Stats Block -->
+<div class="bg-primary text-white rounded-xl p-8 atmospheric-shadow signature-gradient">
+<p class="text-[0.65rem] uppercase font-bold text-white/70 mb-4 tracking-widest">Performance Index</p>
+<div class="flex items-end gap-2">
+<span class="text-5xl font-extrabold">9.4</span>
+<span class="text-white/70 text-sm mb-1">/ 10</span>
+</div>
+<p class="mt-4 text-sm text-white/80 leading-relaxed">Elena is consistently in the top 5% of architectural contributors with zero missed project milestones in FY24.</p>
+</div>
+</div>
+<!-- Right Column: Employment & Attendance -->
+<div class="col-span-12 lg:col-span-8 flex flex-col gap-6">
+<!-- Employment Detail Section -->
+<div class="bg-surface-container-lowest rounded-xl p-8 atmospheric-shadow">
+<div class="flex items-center justify-between mb-8">
+<h3 class="text-xl font-bold tracking-tight">Employment Architecture</h3>
+<span class="px-4 py-1.5 bg-green-100 text-green-800 text-[0.65rem] font-bold uppercase rounded-full">Active Record</span>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-y-10 gap-x-8">
+<div>
+<p class="text-[0.65rem] uppercase font-bold text-on-surface-variant mb-1">Employee ID</p>
+<p class="font-semibold text-lg">EX-90422</p>
+</div>
+<div>
+<p class="text-[0.65rem] uppercase font-bold text-on-surface-variant mb-1">Date of Hire</p>
+<p class="font-semibold text-lg">Oct 14, 2019</p>
+</div>
+<div>
+<p class="text-[0.65rem] uppercase font-bold text-on-surface-variant mb-1">Tenure</p>
+<p class="font-semibold text-lg">4y 5m</p>
+</div>
+<div>
+<p class="text-[0.65rem] uppercase font-bold text-on-surface-variant mb-1">Department</p>
+<p class="font-semibold text-lg">Systems Design</p>
+</div>
+<div>
+<p class="text-[0.65rem] uppercase font-bold text-on-surface-variant mb-1">Direct Manager</p>
+<div class="flex items-center gap-2 mt-1">
+<div class="w-6 h-6 rounded-full bg-surface-container-high text-[10px] flex items-center justify-center font-bold">MK</div>
+<p class="font-semibold">Marcus Kaelin</p>
+</div>
+</div>
+<div>
+<p class="text-[0.65rem] uppercase font-bold text-on-surface-variant mb-1">Work Type</p>
+<p class="font-semibold text-lg">Full-time Regular</p>
+</div>
+</div>
+</div>
+<!-- Attendance Summary -->
+<div class="bg-surface-container-lowest rounded-xl p-8 atmospheric-shadow">
+<div class="flex items-center justify-between mb-8">
+<h3 class="text-xl font-bold tracking-tight">Attendance Ledger</h3>
+<button class="text-primary text-sm font-bold flex items-center gap-1 hover:underline">
+                                Full History
+                                <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+<div class="grid grid-cols-4 gap-4 mb-10">
+<div class="bg-surface-container-low p-4 rounded-xl">
+<p class="text-[0.6rem] uppercase font-bold text-on-surface-variant mb-1">On-Time %</p>
+<p class="text-2xl font-bold text-primary">98.2%</p>
+</div>
+<div class="bg-surface-container-low p-4 rounded-xl">
+<p class="text-[0.6rem] uppercase font-bold text-on-surface-variant mb-1">PTO Balance</p>
+<p class="text-2xl font-bold text-on-surface">14 Days</p>
+</div>
+<div class="bg-surface-container-low p-4 rounded-xl">
+<p class="text-[0.6rem] uppercase font-bold text-on-surface-variant mb-1">Sick Leave</p>
+<p class="text-2xl font-bold text-on-surface">2 Days</p>
+</div>
+<div class="bg-surface-container-low p-4 rounded-xl">
+<p class="text-[0.6rem] uppercase font-bold text-on-surface-variant mb-1">Overtime</p>
+<p class="text-2xl font-bold text-on-surface">12.5h</p>
+</div>
+</div>
+<div class="space-y-4">
+<p class="text-[0.7rem] uppercase font-bold text-on-surface-variant tracking-widest border-b border-surface-container pb-2">Recent Logs</p>
+<!-- Attendance Row 1 -->
+<div class="flex items-center justify-between py-2 group">
+<div class="flex items-center gap-4">
+<div class="w-2 h-12 bg-primary rounded-full"></div>
+<div>
+<p class="font-bold">Monday, March 18</p>
+<p class="text-xs text-on-surface-variant">Clock In: 08:55 AM • Clock Out: 05:42 PM</p>
+</div>
+</div>
+<div class="text-right">
+<p class="font-bold text-sm">8h 47m</p>
+<span class="text-[0.6rem] font-bold text-primary-container bg-on-primary-container/15 px-2 py-0.5 rounded-full uppercase">Standard</span>
+</div>
+</div>
+<!-- Attendance Row 2 -->
+<div class="flex items-center justify-between py-2">
+<div class="flex items-center gap-4">
+<div class="w-2 h-12 bg-primary rounded-full"></div>
+<div>
+<p class="font-bold">Friday, March 15</p>
+<p class="text-xs text-on-surface-variant">Clock In: 09:02 AM • Clock Out: 06:15 PM</p>
+</div>
+</div>
+<div class="text-right">
+<p class="font-bold text-sm">9h 13m</p>
+<span class="text-[0.6rem] font-bold text-tertiary-container bg-tertiary-fixed px-2 py-0.5 rounded-full uppercase">Overtime</span>
+</div>
+</div>
+<!-- Attendance Row 3 -->
+<div class="flex items-center justify-between py-2">
+<div class="flex items-center gap-4">
+<div class="w-2 h-12 bg-error rounded-full"></div>
+<div>
+<p class="font-bold">Thursday, March 14</p>
+<p class="text-xs text-on-surface-variant">Clock In: -- : -- • Clock Out: -- : --</p>
+</div>
+</div>
+<div class="text-right">
+<p class="font-bold text-sm text-error">Excused</p>
+<span class="text-[0.6rem] font-bold text-on-error-container bg-error-container px-2 py-0.5 rounded-full uppercase">Medical</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Full Width Bento Piece -->
+<div class="col-span-12">
+<div class="bg-surface-container-high/40 rounded-xl p-8 flex flex-col md:flex-row items-center gap-8 border border-outline-variant/10">
+<div class="flex-1">
+<h4 class="text-lg font-bold mb-2">Professional Summary</h4>
+<p class="text-sm text-on-surface-variant leading-relaxed italic">
+                                "Strategic architect with a focus on scalable enterprise ecosystems. Elena leads the Madrid design team in refining the core interface protocols of the Executive Lens platform. Recognized for precision, technical leadership, and collaborative mentoring."
+                            </p>
+</div>
+<div class="flex gap-4">
+<div class="text-center px-6 border-r border-outline-variant/30">
+<p class="text-xs font-bold uppercase text-on-surface-variant">Endorsements</p>
+<p class="text-2xl font-bold">42</p>
+</div>
+<div class="text-center px-6">
+<p class="text-xs font-bold uppercase text-on-surface-variant">Certifications</p>
+<p class="text-2xl font-bold">08</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>

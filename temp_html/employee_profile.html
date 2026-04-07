@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Employee Profile | Executive Lens</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-on-surface": "#edf0ff",
+                        "surface-container-low": "#f1f3ff",
+                        "on-secondary-fixed-variant": "#374763",
+                        "surface-variant": "#d8e2ff",
+                        "on-primary-fixed-variant": "#0040a2",
+                        "on-error-container": "#93000a",
+                        "on-surface": "#051a3e",
+                        "outline": "#737685",
+                        "error-container": "#ffdad6",
+                        "on-secondary-container": "#51617e",
+                        "tertiary-container": "#8c4a00",
+                        "surface": "#faf9ff",
+                        "on-error": "#ffffff",
+                        "primary-fixed": "#dae2ff",
+                        "on-tertiary-container": "#ffc9a0",
+                        "primary-container": "#0052cc",
+                        "surface-container-high": "#e1e8ff",
+                        "on-tertiary-fixed-variant": "#6e3900",
+                        "tertiary-fixed-dim": "#ffb77e",
+                        "primary-fixed-dim": "#b2c5ff",
+                        "secondary": "#4f5f7b",
+                        "error": "#ba1a1a",
+                        "on-primary": "#ffffff",
+                        "outline-variant": "#c3c6d6",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-dim": "#ccdaff",
+                        "secondary-container": "#cdddff",
+                        "secondary-fixed-dim": "#b7c7e8",
+                        "inverse-primary": "#b2c5ff",
+                        "on-primary-container": "#c4d2ff",
+                        "on-primary-fixed": "#001848",
+                        "tertiary-fixed": "#ffdcc3",
+                        "on-secondary-fixed": "#091c35",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-highest": "#d8e2ff",
+                        "background": "#faf9ff",
+                        "primary": "#003d9b",
+                        "surface-tint": "#0c56d0",
+                        "on-tertiary-fixed": "#2f1500",
+                        "surface-container": "#e9edff",
+                        "surface-bright": "#faf9ff",
+                        "on-secondary": "#ffffff",
+                        "on-surface-variant": "#434654",
+                        "tertiary": "#6a3600",
+                        "secondary-fixed": "#d6e3ff",
+                        "inverse-surface": "#1d3054",
+                        "on-background": "#051a3e"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3 { font-family: 'Manrope', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .atmospheric-shadow {
+            box-shadow: 0px 12px 32px rgba(5, 26, 62, 0.06);
+        }
+        .signature-gradient {
+            background: linear-gradient(135deg, #003d9b 0%, #0052cc 100%);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface">
+<!-- SideNavBar (Shared Component) -->
+<aside class="h-screen w-64 fixed left-0 top-0 flex flex-col h-full py-6 px-4 bg-slate-50 dark:bg-slate-900 border-none z-50">
+<div class="mb-10 px-2">
+<h1 class="text-xl font-bold tracking-tight text-blue-900 dark:text-blue-100">Executive Lens</h1>
+<p class="text-[0.65rem] uppercase tracking-widest text-slate-500 font-bold mt-1">Workforce Intelligence</p>
+</div>
+<nav class="flex-1 space-y-1">
+<a class="flex items-center gap-3 px-3 py-3 text-slate-500 dark:text-slate-400 font-medium hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors rounded-xl" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-label">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-3 text-blue-700 dark:text-blue-400 font-bold border-r-4 border-blue-700 dark:border-blue-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors rounded-l-xl" href="#">
+<span class="material-symbols-outlined" data-icon="badge">badge</span>
+<span class="font-label">Directory</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-3 text-slate-500 dark:text-slate-400 font-medium hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors rounded-xl" href="#">
+<span class="material-symbols-outlined" data-icon="event_busy">event_busy</span>
+<span class="font-label">Leave Management</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-3 text-slate-500 dark:text-slate-400 font-medium hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors rounded-xl" href="#">
+<span class="material-symbols-outlined" data-icon="pending_actions">pending_actions</span>
+<span class="font-label">Attendance</span>
+</a>
+</nav>
+<div class="mt-auto pt-6 border-t border-slate-200 dark:border-slate-800 space-y-1">
+<a class="flex items-center gap-3 px-3 py-3 text-slate-500 dark:text-slate-400 font-medium hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors rounded-xl" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="font-label">Settings</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-3 text-slate-500 dark:text-slate-400 font-medium hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors rounded-xl" href="#">
+<span class="material-symbols-outlined" data-icon="help">help</span>
+<span class="font-label">Support</span>
+</a>
+</div>
+</aside>
+<!-- Main Content Wrapper -->
+<main class="ml-64 min-h-screen">
+<!-- TopNavBar (Shared Component) -->
+<header class="fixed top-0 right-0 w-[calc(100%-16rem)] h-16 z-40 bg-white/80 dark:bg-slate-950/80 backdrop-blur-md shadow-sm dark:shadow-none flex justify-between items-center px-8">
+<div class="flex items-center gap-8">
+<div class="relative">
+<span class="absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant material-symbols-outlined">search</span>
+<input class="pl-10 pr-4 py-2 bg-surface-container-high border-none rounded-xl focus:ring-1 focus:ring-primary w-64 text-sm" placeholder="Search Directory..." type="text"/>
+</div>
+<nav class="flex gap-6">
+<a class="text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-300 transition-all text-sm font-medium" href="#">Overview</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-300 transition-all text-sm font-medium" href="#">Reports</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-300 transition-all text-sm font-medium" href="#">Analytics</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 text-on-surface-variant hover:bg-surface-container transition-colors rounded-full">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+<button class="p-2 text-on-surface-variant hover:bg-surface-container transition-colors rounded-full">
+<span class="material-symbols-outlined" data-icon="mail">mail</span>
+</button>
+<div class="flex items-center gap-3 pl-4 border-l border-outline-variant/30">
+<img alt="User Profile Avatar" class="w-8 h-8 rounded-full object-cover" data-alt="close-up portrait of a professional man in his 40s with a friendly expression and short hair in an office setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB13gt89JIOF22b75UMbP87RwDl-lPUq5s05oSXaCq_mjtWTJBQwBgc0wLy-9DoSlgLMCKx0rOmwEw0h78F0rJBYGE2V3MUgmiy3hLKUqff-5GiETLsNBEPPigk0Bs0Vjm44efYwDIR0v-sF0kNzf9ckVJ5QrRwPYh2Pu6SLueBNOKqTSC3ekt1YOEarYyq7qYc3fRFVt8dbGDKf-Tr0cC3LAZ8E0CYLXuhX2O2PLUr2NlCk3fTz8ZthQ4MSawdGLYodVUCdPOf3rnI"/>
+<span class="text-sm font-semibold">Admin Panel</span>
+</div>
+</div>
+</header>
+<!-- Page Canvas -->
+<div class="pt-24 px-8 pb-12">
+<!-- Breadcrumbs / Action Row -->
+<div class="flex justify-between items-end mb-8">
+<div>
+<span class="text-[0.7rem] uppercase tracking-widest font-bold text-on-surface-variant mb-1 block">Directory / Personnel</span>
+<h2 class="text-3xl font-extrabold tracking-tight">Employee Profile</h2>
+</div>
+<div class="flex gap-3">
+<button class="px-5 py-2.5 bg-surface-container-high text-on-surface font-semibold rounded-xl hover:bg-surface-container-highest transition-colors text-sm flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="edit">edit</span>
+                        Edit Profile
+                    </button>
+<button class="px-5 py-2.5 signature-gradient text-white font-semibold rounded-xl atmospheric-shadow text-sm flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="download">download</span>
+                        Export Dossier
+                    </button>
+</div>
+</div>
+<!-- Bento Grid Layout -->
+<div class="grid grid-cols-12 gap-6">
+<!-- Primary Profile Card -->
+<div class="col-span-12 lg:col-span-4 flex flex-col gap-6">
+<div class="bg-surface-container-lowest rounded-xl p-8 atmospheric-shadow relative overflow-hidden">
+<div class="absolute top-0 right-0 w-32 h-32 bg-primary/5 rounded-full -mr-16 -mt-16"></div>
+<div class="flex flex-col items-center text-center relative z-10">
+<img alt="Elena Rodriguez" class="w-32 h-32 rounded-xl object-cover mb-6 ring-4 ring-surface-container-high" data-alt="professional portrait of a confident hispanic woman with glasses and dark hair smiling in a bright modern office" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCudmGwZgBIsVl5SfU6_r-RVuyoOh7p85dYRzEm-A2Of81PA2eLvPmu1j_eaCrlLwNKDDKTwUNqV_TF-MXenvvvdzovaPHdGJaxISvP2_D-5Z3A7NdyQejfOyZGw4uZgK8TvjLfznJpw9Dpm35dClGZn2gdBqfGaqHcr_uZVyFZPL_ARXqrTy_62oTtYdCNDvMBOvccEcIUsF_cy63ZbPUUczBQAuODJU8lr8ICdl8duFzILijTRM_7fi8lF3wIdR8vb3-veoTXVU91"/>
+<h3 class="text-2xl font-bold">Elena Rodriguez</h3>
+<p class="text-primary font-semibold text-sm">Senior Product Architect</p>
+<div class="mt-6 w-full flex justify-center gap-2">
+<span class="px-3 py-1 bg-primary/10 text-primary text-[0.65rem] font-bold uppercase tracking-tighter rounded-full">Engineering</span>
+<span class="px-3 py-1 bg-tertiary-fixed text-tertiary text-[0.65rem] font-bold uppercase tracking-tighter rounded-full">Remote / HQ</span>
+</div>
+<div class="mt-8 w-full space-y-4 text-left border-t border-surface-container pt-6">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container-low flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="mail">mail</span>
+</div>
+<div>
+<p class="text-[0.65rem] uppercase font-bold text-on-surface-variant">Work Email</p>
+<p class="text-sm font-medium">e.rodriguez@exlens.io</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container-low flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="call">call</span>
+</div>
+<div>
+<p class="text-[0.65rem] uppercase font-bold text-on-surface-variant">Phone Number</p>
+<p class="text-sm font-medium">+1 (555) 239-0198</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container-low flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="location_on">location_on</span>
+</div>
+<div>
+<p class="text-[0.65rem] uppercase font-bold text-on-surface-variant">Base Office</p>
+<p class="text-sm font-medium">Madrid Innovation Hub</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Quick Stats Block -->
+<div class="bg-primary text-white rounded-xl p-8 atmospheric-shadow signature-gradient">
+<p class="text-[0.65rem] uppercase font-bold text-white/70 mb-4 tracking-widest">Performance Index</p>
+<div class="flex items-end gap-2">
+<span class="text-5xl font-extrabold">9.4</span>
+<span class="text-white/70 text-sm mb-1">/ 10</span>
+</div>
+<p class="mt-4 text-sm text-white/80 leading-relaxed">Elena is consistently in the top 5% of architectural contributors with zero missed project milestones in FY24.</p>
+</div>
+</div>
+<!-- Right Column: Employment & Attendance -->
+<div class="col-span-12 lg:col-span-8 flex flex-col gap-6">
+<!-- Employment Detail Section -->
+<div class="bg-surface-container-lowest rounded-xl p-8 atmospheric-shadow">
+<div class="flex items-center justify-between mb-8">
+<h3 class="text-xl font-bold tracking-tight">Employment Architecture</h3>
+<span class="px-4 py-1.5 bg-green-100 text-green-800 text-[0.65rem] font-bold uppercase rounded-full">Active Record</span>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-y-10 gap-x-8">
+<div>
+<p class="text-[0.65rem] uppercase font-bold text-on-surface-variant mb-1">Employee ID</p>
+<p class="font-semibold text-lg">EX-90422</p>
+</div>
+<div>
+<p class="text-[0.65rem] uppercase font-bold text-on-surface-variant mb-1">Date of Hire</p>
+<p class="font-semibold text-lg">Oct 14, 2019</p>
+</div>
+<div>
+<p class="text-[0.65rem] uppercase font-bold text-on-surface-variant mb-1">Tenure</p>
+<p class="font-semibold text-lg">4y 5m</p>
+</div>
+<div>
+<p class="text-[0.65rem] uppercase font-bold text-on-surface-variant mb-1">Department</p>
+<p class="font-semibold text-lg">Systems Design</p>
+</div>
+<div>
+<p class="text-[0.65rem] uppercase font-bold text-on-surface-variant mb-1">Direct Manager</p>
+<div class="flex items-center gap-2 mt-1">
+<div class="w-6 h-6 rounded-full bg-surface-container-high text-[10px] flex items-center justify-center font-bold">MK</div>
+<p class="font-semibold">Marcus Kaelin</p>
+</div>
+</div>
+<div>
+<p class="text-[0.65rem] uppercase font-bold text-on-surface-variant mb-1">Work Type</p>
+<p class="font-semibold text-lg">Full-time Regular</p>
+</div>
+</div>
+</div>
+<!-- Attendance Summary -->
+<div class="bg-surface-container-lowest rounded-xl p-8 atmospheric-shadow">
+<div class="flex items-center justify-between mb-8">
+<h3 class="text-xl font-bold tracking-tight">Attendance Ledger</h3>
+<button class="text-primary text-sm font-bold flex items-center gap-1 hover:underline">
+                                Full History
+                                <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+<div class="grid grid-cols-4 gap-4 mb-10">
+<div class="bg-surface-container-low p-4 rounded-xl">
+<p class="text-[0.6rem] uppercase font-bold text-on-surface-variant mb-1">On-Time %</p>
+<p class="text-2xl font-bold text-primary">98.2%</p>
+</div>
+<div class="bg-surface-container-low p-4 rounded-xl">
+<p class="text-[0.6rem] uppercase font-bold text-on-surface-variant mb-1">PTO Balance</p>
+<p class="text-2xl font-bold text-on-surface">14 Days</p>
+</div>
+<div class="bg-surface-container-low p-4 rounded-xl">
+<p class="text-[0.6rem] uppercase font-bold text-on-surface-variant mb-1">Sick Leave</p>
+<p class="text-2xl font-bold text-on-surface">2 Days</p>
+</div>
+<div class="bg-surface-container-low p-4 rounded-xl">
+<p class="text-[0.6rem] uppercase font-bold text-on-surface-variant mb-1">Overtime</p>
+<p class="text-2xl font-bold text-on-surface">12.5h</p>
+</div>
+</div>
+<div class="space-y-4">
+<p class="text-[0.7rem] uppercase font-bold text-on-surface-variant tracking-widest border-b border-surface-container pb-2">Recent Logs</p>
+<!-- Attendance Row 1 -->
+<div class="flex items-center justify-between py-2 group">
+<div class="flex items-center gap-4">
+<div class="w-2 h-12 bg-primary rounded-full"></div>
+<div>
+<p class="font-bold">Monday, March 18</p>
+<p class="text-xs text-on-surface-variant">Clock In: 08:55 AM • Clock Out: 05:42 PM</p>
+</div>
+</div>
+<div class="text-right">
+<p class="font-bold text-sm">8h 47m</p>
+<span class="text-[0.6rem] font-bold text-primary-container bg-on-primary-container/15 px-2 py-0.5 rounded-full uppercase">Standard</span>
+</div>
+</div>
+<!-- Attendance Row 2 -->
+<div class="flex items-center justify-between py-2">
+<div class="flex items-center gap-4">
+<div class="w-2 h-12 bg-primary rounded-full"></div>
+<div>
+<p class="font-bold">Friday, March 15</p>
+<p class="text-xs text-on-surface-variant">Clock In: 09:02 AM • Clock Out: 06:15 PM</p>
+</div>
+</div>
+<div class="text-right">
+<p class="font-bold text-sm">9h 13m</p>
+<span class="text-[0.6rem] font-bold text-tertiary-container bg-tertiary-fixed px-2 py-0.5 rounded-full uppercase">Overtime</span>
+</div>
+</div>
+<!-- Attendance Row 3 -->
+<div class="flex items-center justify-between py-2">
+<div class="flex items-center gap-4">
+<div class="w-2 h-12 bg-error rounded-full"></div>
+<div>
+<p class="font-bold">Thursday, March 14</p>
+<p class="text-xs text-on-surface-variant">Clock In: -- : -- • Clock Out: -- : --</p>
+</div>
+</div>
+<div class="text-right">
+<p class="font-bold text-sm text-error">Excused</p>
+<span class="text-[0.6rem] font-bold text-on-error-container bg-error-container px-2 py-0.5 rounded-full uppercase">Medical</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Full Width Bento Piece -->
+<div class="col-span-12">
+<div class="bg-surface-container-high/40 rounded-xl p-8 flex flex-col md:flex-row items-center gap-8 border border-outline-variant/10">
+<div class="flex-1">
+<h4 class="text-lg font-bold mb-2">Professional Summary</h4>
+<p class="text-sm text-on-surface-variant leading-relaxed italic">
+                                "Strategic architect with a focus on scalable enterprise ecosystems. Elena leads the Madrid design team in refining the core interface protocols of the Executive Lens platform. Recognized for precision, technical leadership, and collaborative mentoring."
+                            </p>
+</div>
+<div class="flex gap-4">
+<div class="text-center px-6 border-r border-outline-variant/30">
+<p class="text-xs font-bold uppercase text-on-surface-variant">Endorsements</p>
+<p class="text-2xl font-bold">42</p>
+</div>
+<div class="text-center px-6">
+<p class="text-xs font-bold uppercase text-on-surface-variant">Certifications</p>
+<p class="text-2xl font-bold">08</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- FAB Suppression: On profile pages, primary actions are in the header/dossier export, so no persistent FAB is used here per Design System guidelines. -->
+</body></html>
